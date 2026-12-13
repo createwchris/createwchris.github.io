@@ -1,0 +1,43 @@
+{
+  "url": "https://createwithchris.com",
+  "name": "Chris Allen",
+  "email": "allen.chris.j@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/allenchrisj/",
+  "year": 2026,
+  "titleTag": "Chris Allen | Head of Product",
+  "description": "15+ years building hardware, software, and AI products across Fortune 50 companies and VC-backed startups. Pickup trucks to autonomous robots to enterprise SaaS.",
+  "hero": {
+    "lead": "Pickup trucks. Autonomous robots. Enterprise SaaS.",
+    "text": "15+ years building hardware, software, and AI products across Fortune 50 companies and the startups disrupting them.",
+    "stats": [["15+","Years exp."],["$100M+","Portfolios led"],["F50 + VC","Companies"]],
+    "mosaic": [
+      {"slug":"chevrolet-colorado","image":"colorado","tag":"Hardware · Automotive","name":"Chevrolet Colorado — Brand & Product Manager"},
+      {"slug":"mastermind-eyeq","image":"eyeq","tag":"Software · SaaS","name":"Mastermind EyeQ"},
+      {"slug":"forterra-autodrive","image":"forterra","tag":"AI · Autonomy","name":"Forterra AutoDrive"}
+    ]
+  },
+  "marquee": ["Product Strategy","Hardware","Software","AI & ML","Autonomous Vehicles","Go to Market","Roadmapping","Data Analysis","Org Design","Automotive","SaaS","Fortune 50","Startups"],
+  "logos": [["GM","General Motors"],["Stellantis","FCA · Jeep · Ram"],["CDK","CDK Global"],["S&P Global","Mastermind"],["Forterra","Autonomy"],["J.D. Power","Research"],["Omnicom","Designory"]],
+  "about": {
+    "quote": "A marketing professional with an engineering mind — built for the messy intersection where great products are born.",
+    "body": "From J.D. Power to General Motors, Stellantis to early-stage autonomy startups. 15+ years of shipping products that real people use — trucks, robotic vehicles, and enterprise SaaS."
+  },
+  "skills": [
+    ["pin","Product development","Strategy · Roadmap · GTM · Unit economics"],
+    ["users","Leadership","Team building · Org design · Coaching"],
+    ["chart","Data analysis","ML · Forecasting · BI visualization"],
+    ["rocket","0 → 1 building","Startup · MVP · Intrapreneurship"]
+  ],
+  "tools": "Figma · Jira · Confluence · Tableau · Power BI · Azure DevOps · Miro · Snowflake · Looker",
+  "commentaryIntro": "Product thinking happens in the spaces between meetings and deliverables. This is where I capture what I'm learning, what's challenging conventional wisdom, and what I think matters for the future of product development.",
+  "redirects": [
+    ["/thoughts-and-leadership/","/commentary/"],
+    ["/dont-sweat-the-pink-bottle/","/commentary/dont-sweat-the-pink-bottle/"],
+    ["/artificial-intelligence-ai-and-machine-learning-ml-in-real-life-irl/","/commentary/ai-and-ml-in-real-life/"],
+    ["/the-manager-becomes-the-product/","/commentary/the-manager-becomes-the-product/"],
+    ["/my-first-startup/","/commentary/my-first-startup/"],
+    ["/expanding-passionate-segments-midsize-trucks/","/commentary/expanding-passionate-segments-midsize-trucks/"],
+    ["/personalization-is-the-key-to-loyalty-and-profitability/","/commentary/overland-from-the-factory/"],
+    ["/wp-content/uploads/2025/02/CJAllen-Resume.pdf","/resume.pdf"]
+  ]
+}
