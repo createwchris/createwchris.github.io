@@ -143,7 +143,7 @@ function home() {
 <p>Open to new product leadership opportunities and collaborations.</p>
 <div class="btns"><a class="btn btn-primary" href="mailto:${S.email}">Get in touch</a><a class="btn btn-ghost" href="${S.linkedin}" target="_blank" rel="noopener">View LinkedIn</a></div></div>${footer()}</section>
 </main>`;
-  const ld = JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: S.name, url: S.url, jobTitle: "Head of Product", email: S.email, sameAs: [S.linkedin], knowsAbout: S.marquee });
+  const ld = JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: S.name, url: S.url, jobTitle: "Product Leader", email: S.email, sameAs: [S.linkedin], knowsAbout: S.marquee });
   // home page has its own footer inside the CTA section, so skip the shared one
   return layout({ title: S.titleTag, desc: S.description, path: "/", body, ld }).replace(/<\/section>\n<\/main><footer[\s\S]*?<\/footer>/, "</section>\n</main>");
 }
