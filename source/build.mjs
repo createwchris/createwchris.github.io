@@ -89,7 +89,7 @@ const icons = {
   rocket: '<path d="M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3-5a9 9 0 0 0 6-8a3 3 0 0 0-3-3a9 9 0 0 0-8 6a6 6 0 0 0-5 3"/><path d="M7 14a6 6 0 0 0-3 6a6 6 0 0 0 6-3"/><path d="M15 9a1 1 0 1 0 2 0a1 1 0 0 0-2 0"/>'
 };
 const nav = () => `<header class="nav"><div class="wrap">
-<a class="brand" href="/"><img src="/logo.png" alt="Create w/Chris logo" width="44" height="44"><span>create <b>w/</b>chris</span></a>
+<a class="brand" href="/"><img src="/logo.png" alt="Create w/Chris logo" width="56" height="56"><span>create <b>w/</b>chris</span></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
 <nav class="navlinks" id="navlinks"><a href="/#creations">Creations</a><a href="/#competencies">Competencies</a><a href="/commentary/">Commentary</a><a class="btn btn-primary" href="/#contact">Let's Create</a></nav>
 </div></header>`;
@@ -100,7 +100,7 @@ function layout({ title, desc, path: p, body, type = "website", ld = "", image }
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">
 <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${og}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0C1E10"><link rel="icon" href="/logo.png">
+<meta name="theme-color" content="#0C1E10"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">${ld ? `<script type="application/ld+json">${ld}</script>` : ""}</head><body>
 ${nav()}${body}${footer()}<script src="/site.js" defer></script></body></html>`;

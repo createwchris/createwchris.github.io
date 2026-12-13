@@ -2,7 +2,7 @@
 @font-face{font-family:"DM Sans";font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/dm-sans-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/dm-sans-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:400;font-style:italic;font-display:swap;src:url(/fonts/dm-sans-latin-400-italic.woff2) format("woff2")}
-:root{--dark:#0C1E10;--surface:#132818;--border:#1E3E24;--accent:#D4580C;--accent-h:#BF4E0A;--warm:#F7F4F0;--sand:#EDEAE4;--text:#E8EDE9;--muted:#6B8B70;--cardline:#C8C4BF;--people:#1E3D24;--ink:#111;--grey:#777;--pad:clamp(20px,4vw,40px);--nav:62px;--max:1200px}
+:root{--dark:#0C1E10;--surface:#132818;--border:#1E3E24;--accent:#D4580C;--accent-h:#BF4E0A;--warm:#F7F4F0;--sand:#EDEAE4;--text:#E8EDE9;--muted:#6B8B70;--cardline:#C8C4BF;--people:#1E3D24;--ink:#111;--grey:#777;--pad:clamp(20px,4vw,40px);--nav:76px;--max:1200px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--nav)}
 body{font-family:"DM Sans",system-ui,sans-serif;background:var(--dark);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -13,8 +13,8 @@ a{color:inherit;text-decoration:none}
 /* nav */
 .nav{position:sticky;top:0;z-index:100;height:var(--nav);background:rgba(12,30,16,.94);backdrop-filter:blur(8px);border-bottom:.5px solid var(--border)}
 .nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:17px;letter-spacing:-.01em}
-.brand img{width:44px;height:44px;border-radius:50%}
+.brand{display:flex;align-items:center;gap:14px;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.brand img{width:56px;height:56px}
 .brand b{color:var(--accent);font-weight:600}
 .navlinks{display:flex;align-items:center;gap:30px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
 .navlinks a:hover{color:var(--text)}
