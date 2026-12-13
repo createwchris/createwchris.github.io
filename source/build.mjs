@@ -202,4 +202,27 @@ for (const [from, to] of S.redirects) {
   write(from.slice(1) + "index.html", `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="${S.url}${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p>This page has moved to <a href="${to}">${S.url}${to}</a>.</p><script>location.replace(${JSON.stringify(to)})</script></body></html>`);
 }
 write("_redirects", S.redirects.map((r) => `${r[0]} ${r[1]} 301`).join("\n") + "\n");
+// The archived WordPress copy was exported with absolute links to the live domain, which now
+// belongs to this site. Point those links back into the archive at build time (originals stay untouched in git).
+{
+  const base = "/archive/wordpress-2025";
+  const root = path.join(OUT, "archive/wordpress-2025");
+  if (fs.existsSync(root)) {
+    const exts = new Set([".html", ".htm", ".css", ".js", ".json", ".xml", ".xsl", ".txt", ".svg"]);
+    const hostRe = /(?:https?:)?(\\?\/\\?\/)(?:www\.)?createwithchris\.com(?=[\\\/"'\s)?#<]|$)/g;
+    let changed = 0;
+    const walk = (dir) => {
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        const p = path.join(dir, e.name);
+        if (e.isDirectory()) { walk(p); continue; }
+        if (!exts.has(path.extname(e.name).toLowerCase())) continue;
+        const before = fs.readFileSync(p, "utf8");
+        const after = before.replace(hostRe, (m, slashes) => (slashes.includes("\\") ? base.replace(/\//g, "\\/") : base));
+        if (after !== before) { fs.writeFileSync(p, after); changed++; }
+      }
+    };
+    walk(root);
+    console.log(`Archive: rewrote links in ${changed} files`);
+  }
+}
 console.log(`Built ${urls.length} pages -> ${OUT}`);
