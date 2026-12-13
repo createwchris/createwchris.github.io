@@ -1,14 +1,14 @@
 ---
-title: automotiveMastermind EyeQ
+title: automotiveMastermind - Enterprise EyeQ
 slug: mastermind-eyeq
 tag: Software · SaaS
-badge: Launched with multiple OEMs
+badge: Launched with multiple OEMs from scratch
 image: eyeq
 role: Senior Product Manager
 company: automotiveMastermind (S&P Global)
 year: 2021 — 2023
 type: Enterprise SaaS · Predictive Analytics
-card: Senior PM — launched an OEM-facing predictive incentive tool, now a flagship product at S&P Global Mobility.
+card: Senior PM — launched OEM-facing predictive incentive tool, now a staple product at S&P Global Mobility.
 related: ai-and-ml-in-real-life, my-first-startup
 ---
 
@@ -27,7 +27,7 @@ I led the product vision, roadmap, and delivery for EnterpriseEyeQ from concept 
 ## Key Outcomes
 
 - Launched EnterpriseEyeQ with **multiple automotive OEMs**
-- Product became a **flagship offering** within S&P Global Mobility post-acquisition
+- Product became a **staple offering** within S&P Global Mobility post-acquisition
 - Managed backlog across **3 Product Owners and 6 Scrum teams**
 - Built MVP migration prediction model in Excel — validated concept before engineering investment
 - Drove OEM incentive spending from broad-based to **individualized, data-driven targeting**

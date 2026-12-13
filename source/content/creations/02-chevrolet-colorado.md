@@ -8,7 +8,7 @@ role: Brand & Product Manager
 company: General Motors
 year: 2014 — 2019
 type: Hardware · Vehicle Program
-card: Brand & Product Manager — led the 3rd-generation launch and $100M+ accessory portfolio development at GM.
+card: Brand & Product Manager — led the 2023 generation planning and $100M+ accessory portfolio development at General Motors.
 related: expanding-passionate-segments-midsize-trucks, overland-from-the-factory
 ---
 

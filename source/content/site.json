@@ -28,7 +28,7 @@
     ["chart","Data analysis","ML · Forecasting · BI visualization"],
     ["rocket","0 → 1 building","Startup · MVP · Intrapreneurship"]
   ],
-  "tools": "Figma · Jira · Confluence · Tableau · Power BI · Azure DevOps · Miro · Snowflake · Looker",
+  "tools": "Snowflake · Looker · Databricks · Claude · Gemini · Aha! · Figma · Jira · Confluence · Tableau · Power BI · Azure DevOps · Miro",
   "commentaryIntro": "Product thinking happens in the spaces between meetings and deliverables. This is where I capture what I'm learning, what's challenging conventional wisdom, and what I think matters for the future of product development.",
   "redirects": [
     ["/thoughts-and-leadership/","/commentary/"],

@@ -139,8 +139,8 @@ function home() {
 <div><div class="skills">${skills}</div><div class="tools">${esc(S.tools)}</div></div></div></div></section>
 <section class="light" id="commentary"><div class="wrap"><div class="sec-head"><span class="label">Commentary</span><a href="/commentary/">All posts →</a></div>
 <div class="cards posts3">${posts.slice(0, 3).map((p) => postCard(p)).join("")}</div></div></section>
-<section class="cta" id="contact"><div class="mid"><span class="label">Let's create</span><h2>Have a hard problem? Let's build something.</h2>
-<p>Open to new product leadership opportunities and collaborations.</p>
+<section class="cta" id="contact"><div class="mid"><span class="label">Let's create</span><h2>Have a hard problem? Let's build something to solve it.</h2>
+<p>Open to new product collaborations.</p>
 <div class="btns"><a class="btn btn-primary" href="mailto:${S.email}">Get in touch</a><a class="btn btn-ghost" href="${S.linkedin}" target="_blank" rel="noopener">View LinkedIn</a></div></div>${footer()}</section>
 </main>`;
   const ld = JSON.stringify({ "@context": "https://schema.org", "@type": "Person", name: S.name, url: S.url, jobTitle: "Product Leader", email: S.email, sameAs: [S.linkedin], knowsAbout: S.marquee });
