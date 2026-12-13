@@ -193,3 +193,4 @@ a:hover .imgbox img{transform:scale(1.04)}
  .postnav{flex-direction:column}.postnav a{max-width:none}.postnav .nx{text-align:left;margin-left:0}
 }
 .related .card .thumb .ph{background:linear-gradient(135deg,#17361d,#0f2414 60%,#1b4a25)}.related .card .thumb .ph::after{background:repeating-linear-gradient(45deg,transparent 0 14px,rgba(255,255,255,.025) 14px 15px)}
+.hero p strong.lead{display:block;margin-bottom:4px}

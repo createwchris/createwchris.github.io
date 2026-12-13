@@ -125,7 +125,7 @@ function home() {
   const body = `<main>
 <section class="hero"><div class="wrap"><div>
 <h1 class="display"><span class="l1">Create products</span><span class="l2">people</span><span class="l3">love.</span></h1>
-<p><strong>${esc(h.lead)}</strong> ${esc(h.text)}</p>
+<p><strong class="lead">${esc(h.lead)}</strong>${esc(h.text)}</p>
 <div class="btns"><a class="btn btn-primary" href="#creations">View my work</a><a class="btn btn-ghost" href="/commentary/">See how I think</a></div>
 <div class="stats">${stats}</div></div>
 <div class="mosaic">${mosaic}</div></div></section>
