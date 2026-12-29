@@ -34,7 +34,8 @@ function inline(s) {
   s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, t, u) => {
     u = u.replace(/&amp;/g, "&");
     u = u.replace(/^https?:\/\/(www\.)?createwithchris\.com/, "");
-    return `<a href="${esc(u) || "/"}">${t}</a>`;
+    const nt = /^(#|mailto:|tel:)/.test(u) ? "" : ' target="_blank" rel="noopener"';
+    return `<a href="${esc(u) || "/"}"${nt}>${t}</a>`;
   });
   s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s).,;:!?]|$)/g, "$1<em>$2</em>");
   return s;
